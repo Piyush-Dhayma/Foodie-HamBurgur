@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie HumBurger</title>
+    <link rel="shortcut icon" href="burger-images/logo.svg" type="image/x-icon">
+    <link
+        href="https://fonts.googleapis.com/css?family=Poppins:100,100italic,200,200italic,300,300italic,regular,italic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+
+    <style>
+        .login {
+            display: flex;
+            text-align: center;
+            justify-content: center;
+        }
+
+        .Login-container {
+            display: flex;
+            justify-content: center;
+            text-align: center;
+            /* height: 100vh; */
+            background-color: peru;
+            padding: 120px;
+            border-radius: 5px;
+            /* CONTAIN-INTRINSIC-BLOCK-SIZE: AUTO 100PX; */
+            width: 100%;
+            text-align: center;
+        }
+
+        input {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+        }
+
+        button {
+            width: 100%;
+            padding: 10px;
+            background-color: orangered;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: darkorange;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="main-content">
+
+        <header>
+            <div class="header-content">
+                <div class="logo">
+                    <img src="./burger-images/logo.svg" alt="">
+                </div>
+                <div class="hamburger-menu-container">
+                    <div class="hamburger-menu">
+                        <!-- <img src="" alt=""> -->
+                        <span class="hamburger-icon">&#9776;</span>
+                    </div>
+                </div>
+                <nav>
+                    <span class="close-icon">&times;</span>
+                    <a href="#burger-1">Top Picks</a>
+                    <a href="#burger-2">Whopper</a>
+                    <a href="#burger-3">Stunner Menu</a>
+                    <a href="#burger-4">New Foodie Collection</a>
+                    <a href="#burger-5">Deal of the Day</a>
+                </nav>
+            </div>
+        </header>
+        <div class="login">
+            <div class="Login-container">
+                <form>
+                    <h2>Login</h2>
+                    <input type="text" placeholder="Username" name="Username" required>
+                    <input type="password" placeholder="Password" name="Password" required>
+                    <input type="password" placeholder="Re-Enter Your Password" name="Password" required>
+                    <button type="submit" onclick="Success()">Login</button>
+                </form>
+            </div>
+        </div>
+
+        <footer>
+            <h3 class="go-to-top">
+                <a href="index.html">Go Back</a>
+            </h3>
+            <p class="footer-text">Made with ❤️ by Anurag Singh</p>
+        </footer>
+
+    </div>
+
+    <script>
+        function Success() {
+            alert("Invalid !");
+        }
+    </script>
+</body>
+
+</html>
